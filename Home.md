@@ -1,0 +1,2 @@
+Welcome to the CS101lab4 wiki!
+I am creating an algorithm that determines a persons number with the use of loops, if statements and modulus. The modulus method will check for a remainder, for the numbers 1-100. So we are asking the user whats the remainder of their number, by 3,5, and 7. The program starts with a while loop of the users input of their choice. When someone choice is Y or y the algorithm will start, and the user will firstly be prompted on their number when divided by 3,5, and 7. The program will only work up to 100.
